@@ -1,10 +1,9 @@
-<p align="center">
-  <!-- BANNER CIBERPUNK ELECTRÓNICO ANIMADO -->
-  <img src="https://vercel.app🎛️%20INGENIERÍA%20ELECTRÓNICA%20|%20FIRMWARE%20DEVELOPER&descAlignY=65&descAlign=50&descSize=15" width="100%" />
-</p>
+# ¡Hola! Soy Edson Valentin 👋
 
-<p align="center">
-  <img src="https://komarev.com" alt="EdsonValentin" />
+<p align="left">
+  <!-- BADGES DE REDES Y ESTADO -->
+  <img src="https://shields.io" alt="Especialidad" />
+  <img src="https://shields.io" alt="Status" />
 </p>
 
 ---
@@ -26,54 +25,33 @@ void setup() {
 
 ---
 
-### 🛠️ HARDWARE & SOFTWARE STACK (LOGOS)
+### 🛠️ HARDWARE & SOFTWARE STACK
 
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+Aquí tienes los badges con formato estándar de alta compatibilidad para que carguen siempre:
+
+*   **Lenguajes:** `C++17` | `C Core` | `Python`
+*   **Hardware y Entornos:** `ESP32 Chip` | `CMake Engine` | `Linux OS` | `Git`
 
 ---
 
-### 📊 PORCENTAJES DE AVANCE Y TELEMETRÍA
+### 📊 PORCENTAJES DE AVANCE
 
-Aquí puedes ver el estado actual de mis habilidades e ingeniería de software (puedes ajustar los porcentajes cuando quieras):
+Utilizaremos barras de progreso de texto sólido para garantizar que ningún servidor externo rompa el diseño visual de tu perfil:
 
 *   **C++ Moderno / Estructuras de Datos**
-    ![C++ Progress](https://geps.dev) **75%**
+    `████████████████████████░░░░░░██` **75%**
 
 *   **Arquitectura de Microcontroladores (ESP32 / AVR)**
-    ![Hardware Progress](https://geps.dev) **70%**
+    `██████████████████████░░░░░░░░██` **70%**
 
 *   **Redes y Protocolos de Comunicación (TCP/IP, MQTT)**
-    ![Networks Progress](https://geps.dev) **60%**
+    `██████████████████░░░░░░░░░░░░██` **60%**
 
 *   **Mecánica Clásica / Física Aplicada a Simulación**
-    ![Physics Progress](https://geps.dev) **65%**
-
----
-
-### 📈 MÉTRICAS DE ACTIVIDAD (CYBERPUNK THEME)
-
-<p align="center">
-  <img src="https://vercel.app" width="49%" />
-  <img src="https://vercel.app" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://herokuapp.com" width="98%" />
-</p>
+    `████████████████████░░░░░░░░░░██` **65%**
 
 ---
 
 ### 📡 CONEXIÓN DE RED
 
-<p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-</p>
+*   💼 **LinkedIn:** [Enlaza tu perfil aquí](https://linkedin.com)
